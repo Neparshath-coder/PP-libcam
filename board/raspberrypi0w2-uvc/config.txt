@@ -1,0 +1,20 @@
+# Raspberry Pi Zero 2 W Configuration
+
+# Enable UART for console
+enable_uart=1
+
+# GPU memory allocation
+gpu_mem=128
+
+# Camera support
+start_x=1
+camera_auto_detect=1
+
+# USB OTG mode
+dtoverlay=dwc2
+
+# Disable Bluetooth to free up resources
+dtoverlay=disable-bt
+
+# Set ARM frequency
+arm_freq=1000

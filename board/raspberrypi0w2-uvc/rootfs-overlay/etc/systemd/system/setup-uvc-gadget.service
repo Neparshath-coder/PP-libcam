@@ -1,0 +1,12 @@
+[Unit]
+Description=Setup UVC Gadget ConfigFS
+After=sys-kernel-config.mount
+Requires=sys-kernel-config.mount
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/setup-uvc-gadget.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

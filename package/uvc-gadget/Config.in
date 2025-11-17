@@ -1,0 +1,13 @@
+config BR2_PACKAGE_UVC_GADGET
+	bool "uvc-gadget"
+	depends on BR2_TOOLCHAIN_HAS_THREADS
+	depends on BR2_USE_MMU
+	help
+	  UVC Gadget application for Linux USB Gadget subsystem.
+	  This allows a Linux device to act as a USB webcam.
+
+	  https://github.com/kbingham/uvc-gadget
+
+comment "uvc-gadget needs a toolchain w/ threads"
+	depends on BR2_USE_MMU
+	depends on !BR2_TOOLCHAIN_HAS_THREADS
