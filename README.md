@@ -1,3 +1,5 @@
+Current File not useable
+
 # Raspberry Pi Zero 2 W - UVC Gadget with Buildroot
 
 This project creates an embedded Linux image for Raspberry Pi Zero 2 W that implements USB Video Class (UVC) gadget functionality, allowing the Pi to act as a USB webcam.
