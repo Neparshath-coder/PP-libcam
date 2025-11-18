@@ -1,4 +1,4 @@
-Current File not useable
+Current Implementation not working
 
 # Raspberry Pi Zero 2 W - UVC Gadget with Buildroot
 
